@@ -22,7 +22,7 @@ const CAMPAIGN_MONTH_NAMES = [
 const CAMPAIGN_DATE = {
   year:  700,
   month: 9,    // 0-indexed - Frostwatch
-  day:   4
+  day:   5
 };
 
 // Derived label — do not edit this line
